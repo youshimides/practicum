@@ -1,0 +1,3 @@
+3|хайпер х|https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3C36J0rok3xqFhrgSY-bEj_F5SW20kn4ErsZqHDMNrYyKaGpoPLzq6xgi&s=10|501|Арсен|true
+1|пк|https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVn2088vAmOv4-PDfP_S3aXFzWrXqIPzPtwpcqfUtgK_vcVVyr_Jzg4ZMJ&s=10|200|нет|true
+2|фыв|https://c.dns-shop.ru/thumb/st4/fit/300/300/b8b2deed3c900a3a5757a7626b3d75ca/991c45bc2ebfbc66d7546da3bd2ca37dbf46aa72f7b931347f41114517fae76e.jpg|100|нет|true
